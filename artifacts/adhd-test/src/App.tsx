@@ -66,7 +66,7 @@ function App() {
 
   return (
     <TooltipProvider>
-      <div className="min-h-[100dvh] w-full flex flex-col bg-background text-foreground font-sans selection:bg-primary/20 overflow-x-hidden">
+      <div className="min-h-[100dvh] w-full flex flex-col bg-background text-foreground font-sans selection:bg-primary/20 overflow-x-hidden" style={{ paddingTop: "env(safe-area-inset-top)" }}>
         <Header onClose={handleReset} />
         {isQuestionScreen && <ProgressBar progress={progress} />}
         
@@ -103,7 +103,7 @@ function App() {
         </main>
 
         {isQuestionScreen && (
-          <div className="w-full bg-background/80 backdrop-blur-sm border-t">
+          <div className="w-full bg-background/80 backdrop-blur-sm border-t pb-[env(safe-area-inset-bottom)]">
             <Pagination total={20} current={questionIndex} answered={answers} />
           </div>
         )}
