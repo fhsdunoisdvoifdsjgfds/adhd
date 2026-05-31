@@ -18,5 +18,5 @@ export const questions = [
   { id: "ADHD-35", text: "I feel a sense of inner restlessness, even when externally I appear calm", cluster: "Life Impact" },
   { id: "ADHD-40", text: "I lose track of time, arriving late or misjudging how long routine activities take", cluster: "Life Impact" },
   { id: "ADHD-47", text: "I procrastinate on important tasks by doing less important but more interesting activities", cluster: "Life Impact" },
-  { id: "ADHD-48", text: "In school, teachers often said I was 'smart but not applying myself'", cluster: "Life Impact" },
+  { id: "ADHD-45", text: "By the end of the day, I feel mentally drained — not from hard work, but from the effort of staying organized and on track", cluster: "Life Impact" },
 ];
