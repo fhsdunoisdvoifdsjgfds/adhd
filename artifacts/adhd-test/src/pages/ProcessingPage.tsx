@@ -32,7 +32,7 @@ export function ProcessingPage({ onComplete }: ProcessingPageProps) {
   }, []);
 
   useEffect(() => {
-    if (activeStep > STEPS.length) {
+    if (activeStep >= STEPS.length) {
       setTimeout(() => {
         onComplete();
       }, 500);
