@@ -96,13 +96,6 @@ export function ResultsPage({ answers, onReset }: ResultsPageProps) {
 
       <div className="w-full max-w-sm space-y-3 mb-10">
         <Button 
-          size="lg" 
-          className="w-full rounded-xl text-lg h-14" 
-          onClick={handleComingSoon}
-        >
-          View Full Profile
-        </Button>
-        <Button 
           variant="outline" 
           size="lg" 
           className="w-full rounded-xl text-lg h-14" 
@@ -119,8 +112,11 @@ export function ResultsPage({ answers, onReset }: ResultsPageProps) {
         </Button>
       </div>
 
-      <div className="text-xs text-muted-foreground text-center max-w-lg p-4 bg-muted/50 rounded-lg">
-        ⚠ Important: This screening tool is for informational purposes only and does not constitute medical advice, diagnosis, or treatment. Only a licensed healthcare professional can diagnose ADHD.
+      <div className="bg-amber-50 border border-amber-200 text-amber-900 p-4 rounded-xl mb-4 text-sm text-left max-w-lg w-full">
+        <p>
+          <span className="font-bold mr-1">⚠ Important:</span>
+          This screening tool is for informational purposes only and does not constitute medical advice, diagnosis, or treatment. Only a licensed healthcare professional can diagnose ADHD.
+        </p>
       </div>
     </motion.div>
   );
