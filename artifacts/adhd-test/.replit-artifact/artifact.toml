@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ADHD Screening Test"
+version = "1.0.0"
+id = "artifacts/adhd-test"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21533
+
+[services.development]
+run = "pnpm --filter @workspace/adhd-test run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/adhd-test", "run", "build" ]
+publicDir = "artifacts/adhd-test/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21533"
+BASE_PATH = "/"
