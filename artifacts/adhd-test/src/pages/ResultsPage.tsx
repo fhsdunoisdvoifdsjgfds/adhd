@@ -96,7 +96,6 @@ export function ResultsPage({ answers, onReset }: ResultsPageProps) {
 
       <div className="w-full max-w-sm space-y-3 mb-10">
         <Button 
-          variant="outline" 
           size="lg" 
           className="w-full rounded-xl text-lg h-14" 
           onClick={onReset}
